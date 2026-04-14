@@ -2,9 +2,9 @@
 
 ## OPÉRATION : CENDRES SILENCIEUSES
 
-**Classification : interne - Diffusiion restreinte au personnel autorisé**
-**Zone d'action : Forêts de Rosewood en direction du complexe pénitentiaire**
-**Début de l'opération : 04-09-1997**
+**Classification : interne - Diffusion restreinte au personnel autorisé**<br>
+**Zone d'action : Forêts de Rosewood en direction du complexe pénitentiaire**<br>
+**Début de l'opération : 04-09-1997**<br>
 
 <hr>
 
